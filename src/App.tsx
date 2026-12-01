@@ -1,5 +1,5 @@
-import { ArrowDownRight, ArrowRight, ArrowUpRight, Menu } from 'lucide-react'
-import { useState, type ReactNode } from 'react'
+import { ArrowDownRight, ArrowUpRight, Menu } from 'lucide-react'
+import { useState } from 'react'
 
 const projects = [
   {
